@@ -1,5 +1,5 @@
 let s="";process.stdin.setEncoding("utf8").on("data",d=>s+=d).on("end",()=>{
-let r=s?s.replace(/\n$/,"").split("\n"):[],k=x=>x.split("\t")[1]||"";
+let r=s?s.replace(/\r?\n$/,"").split(/\r?\n/):[],k=x=>x.split("\t")[1]||"";
 let c=(a,b)=>{a=a.match(/\d+|\D+/g)||[];b=b.match(/\d+|\D+/g)||[];
 for(let i=0;;i++){if(!a[i]||!b[i])return a.length-b.length;
 let x=a[i],y=b[i];if(x==y)continue;
